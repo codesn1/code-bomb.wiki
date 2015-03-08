@@ -4,15 +4,15 @@ Configuring Code Bomb is done using two methods:
 - Setting global variables in-program.
 - Command-line options.
 
-You need to put the in-program configuration in the main function before calling the first test:
+You need to put the in-program configuration in the main function before calling `INIT`:
 
     int main(int argc, char *argv[])
     {
-        // read command-line options
-        INIT(argc, argv);
-
         // set in-program options
         cb_output_compiler_name = 1;
+
+        // read command-line options
+        INIT(argc, argv);
 
         // do other stuff
         ...
