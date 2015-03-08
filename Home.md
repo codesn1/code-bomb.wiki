@@ -1,1 +1,1 @@
-Welcome to the code-bomb wiki!
+Welcome to the Code Bomb wiki. See the sidebar to the right for a list of topics.
