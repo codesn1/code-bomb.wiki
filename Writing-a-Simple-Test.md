@@ -22,6 +22,8 @@ We can test it with a test located in `TestSomeCode.c`:
 
     int main(int argc, char *argv[])
     {
+        INIT(argc, argv);
+
         RUN(add);
 
         return STATUS();
@@ -59,6 +61,8 @@ This tells Code Bomb that if you add 2 and 3, you should get 5. `ASSERT_EQ` only
 
     int main(int argc, char *argv[])
     {
+        INIT(argc, argv);
+
         RUN(add);
 
         return STATUS();
